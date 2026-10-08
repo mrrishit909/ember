@@ -1,0 +1,23 @@
+{
+ "tree.glb": {
+  "tris": 82,
+  "bytes": 9352,
+  "materials": [
+   "Bark",
+   "Forest"
+  ],
+  "missing": [],
+  "orphans": []
+ },
+ "house.glb": {
+  "tris": 98,
+  "bytes": 7332,
+  "materials": [
+   "Ember",
+   "Roof",
+   "Wall"
+  ],
+  "missing": [],
+  "orphans": []
+ }
+}
